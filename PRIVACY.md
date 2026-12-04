@@ -11,6 +11,7 @@ By default it reads and writes with the permissions of the person using it.
 test, the app saves the result, the time, the evidence text and that person's Atlassian account ID on the work item.
 
 **What it stores in Forge storage, hosted by Atlassian.** Threat profiles: their names, descriptions and ATT&CK technique lists.
+For each project, the result of the last gap-ticket request (issue keys and technique names), to avoid creating tickets twice.
 
 **What ATK can see.** Technical logs and usage metrics that Atlassian shows to app developers, unless your admin turns that
 access off. The app logs errors only: the tool name, the HTTP status and the error text, which can include a project or issue key.
